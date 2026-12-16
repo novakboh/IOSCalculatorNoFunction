@@ -1,0 +1,15 @@
+.calculator-button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 1px solid #555555;
+  border-radius: 50%;
+  font-size: 46px;
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  cursor: default;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
